@@ -3,9 +3,9 @@
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=lhvision)](https://github.com/stats-organization/github-stats-extended)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-559%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-561%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-377%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-379%20hrs%207%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-315.06%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -36,40 +36,40 @@ Sunday                   62 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Vue                      5 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   25.16 % 
-Markdown                 5 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   23.29 % 
-Python                   4 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
-Other                    2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-TypeScript               1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+Vue                      5 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   25.93 % 
+Markdown                 5 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
+TypeScript               3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+Python                   2 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+Other                    1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
 
 💻 Operating System: 
-WSL                      20 hrs 41 mins      █████████████████████████   98.05 % 
-Windows                  24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+WSL                      20 hrs 14 mins      ███████████████████████░░   93.45 % 
+Windows                  1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 49 mins (93.97%)
+⏱ AI Coding Time: 19 hrs 22 mins (89.45%)
 
-✍️ 2,506 lines written by AI, 1,148 lines written by hand (68.58% AI-written)
+✍️ 1,680 lines written by AI, 1,660 lines written by hand (50.3% AI-written)
 
-🔤 12,564,369 Input Tokens, 781,374 Output Tokens
+🔤 11,468,417 Input Tokens, 783,836 Output Tokens
 
-💵 $150.14 Estimated AI Cost This Week
+💵 $98.46 Estimated AI Cost This Week
 
-🧠 55 AI Sessions, 322 AI Prompts
+🧠 56 AI Sessions, 332 AI Prompts
 
-GPT                      2,535 lines         ████████████████████████░   97.39 % 
-Fable                    68 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+GPT                      2,014 lines         █████████████████████████   100.00 % 
+Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 68.58% of written lines came from AI
-📝 Concise Prompter — average 320 characters per prompt
+⚖️ Balanced with AI — 50.3% of written lines came from AI
+📝 Concise Prompter — average 297 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 38.16% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 56.78% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -83,5 +83,5 @@ Python                   1 repo              ████░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 04:52:04 UTC
+ Last Updated on 30/11/2026 05:27:48 UTC
 <!--END_SECTION:waka-->
