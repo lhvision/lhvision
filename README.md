@@ -36,29 +36,29 @@ Sunday                   62 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Vue                      5 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   33.51 % 
-TypeScript               3 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
-Markdown                 2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
-Other                    1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
-Python                   1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 % 
+TypeScript               2 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   30.61 % 
+Markdown                 1 hr 40 mins        █████░░░░░░░░░░░░░░░░░░░░   18.61 % 
+Python                   1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+CSS                      54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+Vue                      49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
 
 💻 Operating System: 
-WSL                      14 hrs 4 mins       ███████████████████████░░   90.83 % 
-Windows                  1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
+WSL                      7 hrs 34 mins       █████████████████████░░░░   84.20 % 
+Windows                  1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 31 mins (87.32%)
+⏱ AI Coding Time: 7 hrs 14 mins (80.62%)
 
-✍️ 1,352 lines written by AI, 1,634 lines written by hand (45.28% AI-written)
+✍️ 1,352 lines written by AI, 1,625 lines written by hand (45.41% AI-written)
 
-🔤 4,987,972 Input Tokens, 398,337 Output Tokens
+🔤 3,926,296 Input Tokens, 326,824 Output Tokens
 
-💵 $57.66 Estimated AI Cost This Week
+💵 $52.81 Estimated AI Cost This Week
 
-🧠 41 AI Sessions, 272 AI Prompts
+🧠 24 AI Sessions, 141 AI Prompts
 
 GPT                      1,667 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -67,10 +67,10 @@ Codex-Vscode             0 lines             ░░░░░░░░░░░�
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 45.28% of written lines came from AI
-📝 Concise Prompter — average 222 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 61.02% of changed lines were hand-edited
+⚖️ Balanced with AI — 45.41% of written lines came from AI
+📝 Concise Prompter — average 250 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 60.91% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -84,5 +84,5 @@ Python                   1 repo              ████░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 19:28:10 UTC
+ Last Updated on 03/12/2026 23:02:19 UTC
 <!--END_SECTION:waka-->
